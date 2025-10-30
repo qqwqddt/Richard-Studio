@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Richard Studio — Desenvolvimento de Sites</title>
+  <meta name="description" content="Richard Studio — criação de sites profissionais, lojas online e presença digital. Entre em contato via WhatsApp: +55 33 99876-5259" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23000000'/%3E%3Ctext x='50' y='57' font-size='42' text-anchor='middle' fill='%23D4AF37' font-family='Arial, Helvetica, sans-serif'%3ERR%3C/text%3E%3C/svg%3E">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#000000;
+      --gold:#D4AF37;
+      --muted:rgba(212,175,55,0.15);
+      --card-bg:rgba(255,255,255,0.02);
+      --radius:12px;
+      --max-width:1100px;
+      color-scheme: dark;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      background:var(--bg);
+      color:var(--gold);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+    }
+    a{color:var(--gold); text-decoration:none}
+    .container{max-width:var(--max-width);margin:0 auto;padding:32px}
+
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .brand{display:flex;gap:14px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--muted),transparent);display:flex;align-items:center;justify-content:center;border:1px solid rgba(212,175,55,0.18)}
+    .brand h1{font-size:20px;margin:0;font-weight:800;letter-spacing:0.6px}
+    .brand p{margin:0;font-size:12px;opacity:0.9}
+    nav{display:flex;gap:18px;align-items:center}
+    .btn-cta{background:linear-gradient(90deg,var(--gold),#ffcf6b);color:#000;padding:10px 16px;border-radius:10px;font-weight:700}
+
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;padding:48px 0}
+    .hero .eyebrow{font-size:13px;color:rgba(212,175,55,0.9);text-transform:uppercase;letter-spacing:1.6px}
+    .hero h2{font-size:44px;margin:8px 0;line-height:1.05}
+    .hero p{color:rgba(212,175,55,0.9);max-width:62ch}
+    .card{background:var(--card-bg);border:1px solid rgba(255,255,255,0.03);padding:22px;border-radius:var(--radius)}
+
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:40px 0}
+    .service{padding:20px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.02));border:1px solid rgba(255,255,255,0.03)}
+    .service h3{margin:8px 0 6px;font-size:18px}
+    .service p{margin:0;font-size:14px;color:rgba(212,175,55,0.85)}
+
+    .contact{display:flex;gap:20px;align-items:center;padding:22px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.015), transparent);border:1px solid rgba(255,255,255,0.03)}
+    .contact .phone{font-weight:700;font-size:18px}
+    .whatsapp-btn{display:inline-flex;gap:10px;align-items:center;padding:12px 16px;border-radius:10px;background:var(--gold);color:#000;font-weight:700}
+
+    footer{margin-top:36px;padding:18px 0;color:rgba(212,175,55,0.7);font-size:13px;text-align:center}
+
+    @media (max-width:900px){.hero{grid-template-columns:1fr;}.services{grid-template-columns:1fr 1fr}}
+    @media (max-width:520px){.services{grid-template-columns:1fr}header{flex-direction:column;align-items:flex-start;gap:12px}.hero h2{font-size:32px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden="true">
+          <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img">
+            <rect width="100" height="100" rx="12" fill="#000" />
+            <text x="50" y="60" text-anchor="middle" font-family="Inter, Arial" font-weight="800" font-size="44" fill="#D4AF37">RS</text>
+          </svg>
+        </div>
+        <div>
+          <h1>Richard Studio</h1>
+          <p>Sites profissionais • Lojas online • Branding</p>
+        </div>
+      </div>
+      <nav>
+        <a href="#services">Serviços</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato" class="btn-cta">Contato</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <div class="eyebrow">Agência independente</div>
+          <h2>Criamos sites que convertem — design elegante, performance real.</h2>
+          <p>Richard Studio é especializado em criar presença digital de alto padrão para pequenas e médias empresas. Entregamos sites responsivos, lojas online integradas e manutenção técnica contínua.</p>
+
+          <div style="margin-top:18px;display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+            <a class="whatsapp-btn" href="https://wa.me/5533939987659" target="_blank" rel="noopener noreferrer">📱 Fale no WhatsApp</a>
+            <a href="#sobre" style="padding:12px 16px;border-radius:10px;border:1px solid rgba(212,175,55,0.12);">Sobre nós</a>
+          </div>
+
+          <div style="margin-top:20px;color:rgba(212,175,55,0.55);font-size:13px">Telefone / WhatsApp: <strong class="phone">+55 33 99876-5259</strong></div>
+        </div>
+
+        <aside class="card">
+          <h3>Serviços rápidos</h3>
+          <ul style="padding-left:18px;margin:12px 0;color:rgba(212,175,55,0.9)">
+            <li>Site institucional (WordPress / HTML)</li>
+            <li>Loja online (WooCommerce / Shopify)</li>
+            <li>Landing pages e campanhas</li>
+            <li>SEO técnico e performance</li>
+          </ul>
+          <p style="font-size:13px;color:rgba(212,175,55,0.8)">Entrega ágil, suporte dedicado e possibilidade de contrato mensal de manutenção.</p>
+        </aside>
+      </section>
+
+      <section id="services">
+        <h2 style="margin:0 0 12px 0;font-size:24px">O que fazemos</h2>
+        <div class="services">
+          <div class="service">
+            <h3>Desenvolvimento Web</h3>
+            <p>Sites modernos, responsivos e otimizados para velocidade e SEO.</p>
+          </div>
+          <div class="service">
+            <h3>Loja Virtual</h3>
+            <p>Integração de pagamentos, catálogo e regras de frete para escalar vendas.</p>
+          </div>
+          <div class="service">
+            <h3>Manutenção & Suporte</h3>
+            <p>Atualizações, backups e monitoramento para manter seu site no ar.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="sobre">
+        <h2 style="margin:18px 0 12px 0;font-size:24px">Sobre a Richard Studio</h2>
+        <p style="color:rgba(212,175,55,0.9);max-width:70ch">A <strong>Richard Studio</strong> nasceu com o propósito de transformar ideias em experiências digitais marcantes. Fundada por Richard, nossa missão é oferecer soluções criativas, modernas e eficazes para empresas que desejam crescer no ambiente online. Trabalhamos com design, desenvolvimento e estratégias digitais que refletem o DNA de cada cliente, sempre com foco em resultados e excelência.</p>
+        <p style="color:rgba(212,175,55,0.8);max-width:70ch">Com mais de 977 clientes atendidos, a Richard Studio é referência em qualidade e compromisso. Somos movidos por inovação, estética e tecnologia.</p>
+      </section>
+
+      <section id="contato" style="margin-top:18px">
+        <h2 style="margin-bottom:12px;font-size:24px">Vamos conversar?</h2>
+        <div class="contact">
+          <div>
+            <div style="font-size:13px;color:rgba(212,175,55,0.9)">Entre em contato diretamente pelo WhatsApp</div>
+            <div class="phone">+55 33 99876-5259</div>
+            <div style="margin-top:8px;color:rgba(212,175,55,0.8);font-size:13px">Ou envie um e-mail para: <a href="mailto:contato@richardstudio.com">contato@richardstudio.com</a> (opcional)</div>
+          </div>
+          <div style="margin-left:auto;display:flex;flex-direction:column;gap:8px">
+            <a class="whatsapp-btn" href="https://wa.me/5533939987659" target="_blank" rel="noopener noreferrer">Abrir WhatsApp</a>
+            <a href="tel:+5533939987659" style="padding:10px 14px;border-radius:10px;border:1px solid rgba(255,255,255,0.04);">Ligar agora</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      © <span id="year"></span> Richard Studio — Desenvolvedor: Richard. Todos os direitos reservados.
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
